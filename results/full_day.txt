@@ -1,0 +1,150 @@
+  Agent:    Hello Asha, this is the repair service about your refrigerator visit, 9 AM - 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 7
+  Agent:    Sorry, that is not one of the choices.
+  Agent:    Hello Asha, this is the repair service about your refrigerator visit, 9 AM - 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 1
+  Agent:    Thank you, I need a few details for the technician.
+  Agent:    What is the problem with your refrigerator?
+  Customer: It is not cooling
+  Agent:    Which landmark is near your home?
+  Customer: Near City Mall
+  Agent:    Is 9 AM - 11 AM tomorrow fine for you?
+  Customer: Yes
+  Agent:    Your visit is set for tomorrow, 9 AM - 11 AM. Thank you.
+  Agent:    नमस्ते Bharat, यह रिपेयर सर्विस से आपकी washing machine विज़िट (11 AM - 1 PM) के बारे में कॉल है। कल की विज़िट पक्की करने के लिए 1, रद्द करने के लिए 2, समय बदलने के लिए 3 दबाएँ।
+  Customer: 1
+  Agent:    धन्यवाद, टेक्नीशियन के लिए कुछ जानकारी चाहिए।
+  Agent:    आपकी washing machine में क्या समस्या है?
+  Customer: मशीन घूम नहीं रही है
+  Agent:    आपके घर के पास कौन सी जानी-पहचानी जगह है?
+  Customer: शिव मंदिर के पास
+  Agent:    क्या कल 11 AM - 1 PM का समय ठीक है?
+  Customer: हाँ
+  Agent:    आपकी विज़िट कल 11 AM - 1 PM के लिए तय है। धन्यवाद।
+  Agent:    Hello Charu, this is the repair service about your air conditioner visit, 2 PM - 4 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: (no answer)
+  Agent:    Hello Charu, this is the repair service about your air conditioner visit, 2 PM - 4 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: (no answer)
+  Agent:    Hello Dev, this is the repair service about your microwave visit, 4 PM - 6 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 2
+  Agent:    Your visit is cancelled. There is no fee. Thank you for telling us.
+  Agent:    Hello Esha, this is the repair service about your refrigerator visit, 9 AM - 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 1
+  Agent:    Thank you, I need a few details for the technician.
+  Agent:    What is the problem with your refrigerator?
+  Customer: Actually, I will not be home
+  Agent:    No problem, we will not come at that time. Would another time tomorrow suit you? Open: 2 PM - 4 PM, 4 PM - 6 PM.
+  Customer: (no answer)
+  Agent:    Thank you. A team member will contact you to settle this.
+  Agent:    Hello Farhan, this is the repair service about your geyser visit, 11 AM - 1 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 1
+  Agent:    Thank you, I need a few details for the technician.
+  Agent:    What is the problem with your geyser?
+  Customer: There is a burning smell from it
+  Agent:    Please stop using the appliance. If it is safe, switch it off at the main switch and stay away from it. I am passing this to our team as urgent.
+  Agent:    नमस्ते Gita, यह रिपेयर सर्विस से आपकी washing machine विज़िट (2 PM - 4 PM) के बारे में कॉल है। कल की विज़िट पक्की करने के लिए 1, रद्द करने के लिए 2, समय बदलने के लिए 3 दबाएँ।
+  Customer: 1
+  Agent:    धन्यवाद, टेक्नीशियन के लिए कुछ जानकारी चाहिए।
+  Agent:    आपकी washing machine में क्या समस्या है?
+  Customer: Paani leak ho raha hai
+  Agent:    आपके घर के पास कौन सी जानी-पहचानी जगह है?
+  Customer: Bus stand ke paas
+  Agent:    क्या कल 2 PM - 4 PM का समय ठीक है?
+  Customer: Haan theek hai
+  Agent:    आपकी विज़िट कल 2 PM - 4 PM के लिए तय है। धन्यवाद।
+  Agent:    Hello Hari, this is the repair service about your dishwasher visit, 9 AM - 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 3
+  Agent:    Sure, let us find a new time. I need a few details first.
+  Agent:    What is the problem with your dishwasher?
+  Customer: It does not drain water
+  Agent:    Which landmark is near your home?
+  Customer: Near City Park
+  Agent:    Which time suits you tomorrow? These are open: 9 AM - 11 AM, 2 PM - 4 PM, 4 PM - 6 PM.
+  Customer: Come sometime after lunch, maybe
+  Agent:    Is 2 PM - 4 PM tomorrow fine for you?
+  Customer: Yes, that is fine
+  Agent:    Your visit is set for tomorrow, 2 PM - 4 PM. Thank you.
+  Agent:    Hello Indu, this is the repair service about your air conditioner visit, 11 AM - 1 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 1
+  Agent:    Thank you, I need a few details for the technician.
+  Agent:    What is the problem with your air conditioner?
+  Customer: It makes a loud noise
+  Agent:    Which landmark is near your home?
+  Customer: How much will the repair cost?
+  Agent:    I do not have that answer. I have passed your question to our team, and they will contact you.
+  Agent:    Which landmark is near your home?
+  Customer: Near the library
+  Agent:    Is 11 AM - 1 PM tomorrow fine for you?
+  Customer: Yes
+  Agent:    Your visit is set for tomorrow, 11 AM - 1 PM. Thank you.
+  Agent:    Hello Jatin, this is the repair service about your refrigerator visit, 4 PM - 6 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  Customer: 3
+  Agent:    Sure, let us find a new time. I need a few details first.
+  Agent:    What is the problem with your refrigerator?
+  Customer: The freezer is not cooling
+  Agent:    Which landmark is near your home?
+  Customer: Opposite the post office
+  Agent:    Which time suits you tomorrow? These are open: 9 AM - 11 AM, 4 PM - 6 PM.
+  Customer: 11 AM to 1 PM please
+  Agent:    Sorry, 11 AM - 1 PM is already full. These are open: 9 AM - 11 AM, 4 PM - 6 PM. Which one suits you?
+  Customer: I am not sure
+  Agent:    Thank you. A team member will contact you to settle this.
+
+DECISIONS (one reason each)
+  visit_id | customer | action                       | reason                                                                                                               
+  1        | Asha     | keep                         | Customer confirmed 9 AM - 11 AM                                                                                      
+  2        | Bharat   | keep                         | Customer confirmed 11 AM - 1 PM                                                                                      
+  3        | Charu    | hold_slot_for_human          | No answer after 2 calls, so the visit is not confirmed                                                               
+  4        | Dev      | cancel                       | Customer cancelled, so the slot is free for the waiting list                                                         
+  5        | Esha     | free_slot_and_agree_new_date | Customer will not be home and gave no new time                                                                       
+  6        | Farhan   | hold_slot_for_human          | Possible danger reported: "There is a burning smell from it"                                                         
+  7        | Gita     | keep                         | Customer confirmed 2 PM - 4 PM                                                                                       
+  8        | Hari     | move                         | Customer asked for 2 PM - 4 PM, which had a free technician                                                          
+  9        | Indu     | answer_question              | Question not in the FAQ: "How much will the repair cost?"                                                            
+  9        | Indu     | keep                         | Customer confirmed 11 AM - 1 PM                                                                                      
+  10       | Jatin    | hold_slot_for_human          | The customer's preferred time is still unclear                                                                       
+  101      | Kavya    | offer_open_slot              | 9 AM - 11 AM was open; customer can come at any time and has priority. Needs a confirmation call                     
+  102      | Meera    | offer_open_slot              | 9 AM - 11 AM was open; customer asked for this time and waited longest among those who fit. Needs a confirmation call
+  103      | Nikhil   | offer_open_slot              | 4 PM - 6 PM was open; customer can come at any time and waited longest among those who fit. Needs a confirmation call
+
+TOMORROW'S SCHEDULE BY TECHNICIAN (PostgreSQL)
+  technician   | slot         | customer | appliance       | status      | problem              | landmark                
+  Technician A | 9 AM - 11 AM | Asha     | refrigerator    | confirmed   | It is not cooling    | Near City Mall          
+  Technician A | 11 AM - 1 PM | Bharat   | washing machine | confirmed   | not spinning         | शिव मंदिर के पास        
+  Technician A | 2 PM - 4 PM  | Charu    | air conditioner | on_hold     |                      |                         
+  Technician A | 4 PM - 6 PM  | Nikhil   | geyser          | provisional |                      |                         
+  Technician B | 9 AM - 11 AM | Kavya    | refrigerator    | provisional |                      |                         
+  Technician B | 11 AM - 1 PM | Farhan   | geyser          | on_hold     |                      |                         
+  Technician B | 2 PM - 4 PM  | Gita     | washing machine | confirmed   | water leaking        | Bus stand ke paas       
+  Technician C | 9 AM - 11 AM | Meera    | microwave       | provisional |                      |                         
+  Technician C | 11 AM - 1 PM | Indu     | air conditioner | confirmed   | loud noise           | near library            
+  Technician C | 2 PM - 4 PM  | Hari     | dishwasher      | moved       | does not drain water | near City Park          
+  Technician C | 4 PM - 6 PM  | Jatin    | refrigerator    | on_hold     | freezer not cooling  | opposite the post office
+
+SENT TO A HUMAN, URGENT FIRST (MongoDB)
+  urgent | visit_id | customer | reason                                                      
+  True   | 6        | Farhan   | Possible danger reported: "There is a burning smell from it"
+  False  | 3        | Charu    | No answer after 2 calls, so the visit is not confirmed      
+  False  | 5        | Esha     | Customer will not be home and gave no new time              
+  False  | 9        | Indu     | Question not in the FAQ: "How much will the repair cost?"   
+  False  | 10       | Jatin    | The customer's preferred time is still unclear              
+
+ONE SAVED DOCUMENT (MongoDB, extractions)
+{
+  "visit_id": 1,
+  "asked": "problem",
+  "reply": "It is not cooling",
+  "json": {
+    "language": "hi",
+    "appliance": null,
+    "problem": "It is not cooling",
+    "landmark": null,
+    "slots": [],
+    "slot_certain": false,
+    "agrees": null,
+    "other_day": null,
+    "question": null,
+    "intent": "answer"
+  },
+  "created_at": "2026-12-26 16:48:51.390000"
+}

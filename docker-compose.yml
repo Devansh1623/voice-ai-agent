@@ -1,0 +1,13 @@
+# Starts both databases. If you already run MongoDB locally, start only Postgres:
+#   docker compose up -d postgres
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: voice
+      POSTGRES_PASSWORD: voice   # local demo only
+      POSTGRES_DB: voice_agent
+    ports: ["127.0.0.1:5433:5432"]
+  mongo:
+    image: mongo:8
+    ports: ["127.0.0.1:27018:27017"]
