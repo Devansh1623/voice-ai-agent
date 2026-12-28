@@ -72,8 +72,8 @@ Each run resets the mock data.
 
 Set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env`.
 
-- Successful trace: TODO link (`python cases.py 5`)
-- Failed trace: TODO link (`python run_day.py --break-model`). The model call fails, and the affected visits go to a human instead of being confirmed on a guess.
+- Successful trace: [open in LangSmith](https://smith.langchain.com/public/e2b0664f-efc4-4079-8107-0ab14853b45b/r) (`python cases.py 5`)
+- Failed trace: [open in LangSmith](https://smith.langchain.com/public/9328097b-2328-4293-8892-db801b8b7098/r) (`python run_day.py --break-model`). The model call fails, and the affected visits go to a human instead of being confirmed on a guess.
 
 ## Limits
 
